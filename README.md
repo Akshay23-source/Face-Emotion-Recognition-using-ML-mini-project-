@@ -1,6 +1,6 @@
 
 
-# 😊 Face Emotion Recognition using Python
+# 😊 Face Emotion Recognition using Python and OpenCV,tensorflow
 
 ## 📌 Project Overview
 
